@@ -7,11 +7,12 @@ import matplotlib.pyplot as plt
 def viz_the_integral(
         math_notes:list[str],
         functions:list[None],
+        b:int,
         sup_title:str,
         save_title:str):
 
     # set x_vals
-    x_vals=np.linspace(0, 10, 1000)
+    x_vals=np.linspace(0, b, 1000)
 
     # set up visuals
     fig, axes = plt.subplots(1,len(math_notes),figsize=(12,4))
